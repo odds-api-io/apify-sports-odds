@@ -49,7 +49,7 @@ Example input:
     "apiKey": "YOUR_API_KEY",
     "sport": "basketball",
     "league": "usa-nba",
-    "bookmakers": "DraftKings,Bet365",
+    "bookmakers": "FanDuel,Bet365",
     "markets": "ML,Spread,Totals,Player Props",
     "status": "pending",
     "includeClosingLines": true,
@@ -85,7 +85,7 @@ One row per event, bookmaker, market and selection:
     "awayId": 3435,
     "startTime": "2026-11-28T00:00:00Z",
     "status": "pending",
-    "bookmaker": "DraftKings",
+    "bookmaker": "FanDuel",
     "market": "Spread",
     "label": null,
     "line": -3.5,
@@ -93,7 +93,7 @@ One row per event, bookmaker, market and selection:
     "price": 1.87,
     "closingLine": false,
     "updatedAt": "2026-11-26T18:13:43.297Z",
-    "bookmakerUrl": "https://sportsbook.draftkings.com/event/34515423"
+    "bookmakerUrl": "https://sportsbook.fanduel.com/basketball/nba/miami-heat-@-new-york-knicks-34515423"
 }
 ```
 
@@ -144,11 +144,11 @@ Live events also carry `clock`; esports events carry `esports`.
     "away": "Miami Heat",
     "date": "2026-11-28T00:00:00Z",
     "status": "pending",
-    "bookmaker": "DraftKings",
+    "bookmaker": "FanDuel",
     "market": "Spread",
     "updatedAt": "2026-11-26T18:13:43.297Z",
     "odds": [{ "hdp": -3.5, "home": "1.870", "away": "1.952" }],
-    "url": "https://sportsbook.draftkings.com/event/34515423"
+    "url": "https://sportsbook.fanduel.com/basketball/nba/miami-heat-@-new-york-knicks-34515423"
 }
 ```
 
