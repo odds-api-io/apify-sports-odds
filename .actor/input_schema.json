@@ -45,7 +45,7 @@
         "bookmakers": {
             "title": "Bookmakers",
             "type": "string",
-            "description": "Comma-separated bookmaker names as listed at https://api.odds-api.io/v3/bookmakers, for example Bet365,Unibet,DraftKings. Required for every mode except events. Use bookmakers selected on your plan.",
+            "description": "Comma-separated bookmaker names as listed at https://api.odds-api.io/v3/bookmakers, for example Bet365,Unibet,FanDuel. Required for every mode except events. Use bookmakers selected on your plan.",
             "editor": "textfield",
             "prefill": "Bet365,Unibet"
         },
